@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF -8">
+	 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ofertas | Viveres ELI'S</title>
+    <link rel="stylesheet" href="../Hojas de estilo/prueba.css">
+    <style>
+    /* ===== FORZAR NAVEGACIÓN CENTRADA ===== */
+    /* ===== CONTENEDOR PRINCIPAL CENTRADO ===== */
+    .contentedor {
+        max-width: 1300px !important;
+        margin: 0 auto !important;
+        padding: 0 2rem !important;
+    } 
+	/* ===== TÍTULO PRINCIPAL CENTRADO ===== */
+    .ofertas h2 {
+        text-align: center !important;
+        font-size: 2.5rem !important;
+        color: #1e4a20 !important;
+        border-bottom: 3px solid #ffd966 !important;
+        display: inline-block !important;
+        margin: 2rem auto 1rem !important;
+        padding-bottom: 0.3rem !important;
+    }
+
+    .descripcion {
+        text-align: center !important;
+        font-size: 1.3rem !important;
+        max-width: 800px !important;
+        margin: 0 auto 2rem !important;
+    }
+        /* ===== ESTILOS PARA EL SLIDER ===== */
+        #kiko-slider {
+            margin: 2rem 0 3rem;
+        }
+
+        .slider {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            gap: 1rem;
+            border-radius: 20px;
+            scrollbar-width: thin;
+            scrollbar-color: #ffd966 #1e4a20;
+        }
+
+        .slider::-webkit-scrollbar {
+            height: 10px;
+        }
+
+        .slider::-webkit-scrollbar-track {
+            background: #1e4a20;
+            border-radius: 10px;
+        }
+
+        .slider::-webkit-scrollbar-thumb {
+            background: #ffd966;
+            border-radius: 10px;
+        }
+
+        .slider li {
+            flex: 0 0 100%;
+            scroll-snap-align: start;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            border: 3px solid #ffd966;
+        }
+
+        .slider img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s;
+        }
+
+        .slider img:hover {
+            transform: scale(1.02);
+        }
+
+        /* Navegación del slider */
+        .slider-nav {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 1.5rem 0 2rem;
+        }
+
+        .slider-nav a {
+            background: #1e4a20;
+            color: #ffd966;
+            text-decoration: none;
+            padding: 0.6rem 1.5rem;
+            border-radius: 30px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border: 2px solid #ffd966;
+            transition: all 0.3s;
+            font-family: "Times New Roman", Times, serif;
+        }
+
+        .slider-nav a:hover {
+            background: #ffd966;
+            color: #1e4a20;
+            transform: scale(1.1);
+        }
+
+        /* ===== ESTILOS PARA TARJETAS DE OFERTAS ===== */
+        .galeria-ofertas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .card-oferta {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(30, 74, 32, 0.2);
+            transition: all 0.4s;
+            text-align: center;
+            border: 2px solid #ffd966;
+            position: relative;
+            padding-bottom: 1.8rem;
+        }
+
+        .card-oferta::before {
+            content: 'OFERTA';
+            position: absolute;
+            top: 10px;
+            right: -30px;
+            background: #ff4444;
+            color: white;
+            padding: 0.3rem 2rem;
+            transform: rotate(45deg);
+            font-size: 0.9rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+            z-index: 10;
+        }
+
+        .card-oferta:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 40px #ffd96680;
+            border-color: #1e4a20;
+        }
+
+        .card-oferta img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-bottom: 4px solid #ffd966;
+            transition: transform 0.6s;
+        }
+
+        .card-oferta:hover img {
+            transform: scale(1.08);
+        }
+
+        .card-oferta h4 {
+            font-size: 1.9rem;
+            color: #1e4a20;
+            font-family: "Times New Roman", Times, serif;
+            font-weight: bold;
+            margin: 1.2rem 0 0.8rem;
+        }
+
+        .card-oferta p {
+            font-size: 1.4rem;
+            line-height: 1.8;
+            color: #333;
+            background: linear-gradient(135deg, #f9f9f9, #f0f0f0);
+            padding: 1rem;
+            margin: 0 1rem;
+            border-radius: 15px;
+            border: 1px dashed #ffd966;
+        }
+
+        .card-oferta p strong {
+            font-size: 2rem;
+            color: #b45f06;
+            display: block;
+            margin-top: 0.3rem;
+            text-shadow: 2px 2px 0 #ffd966;
+        }
+
+        /* Banner promocional */
+        .banner-ofertas {
+            text-align: center;
+            margin: 4rem 0 2rem;
+            background: linear-gradient(135deg, #1e4a20, #0f3a10);
+            padding: 2.5rem;
+            border-radius: 60px;
+            border: 4px solid #ffd966;
+        }
+
+        .banner-ofertas p:first-child {
+            font-size: 2.2rem;
+            color: #ffd966;
+            font-family: 'Times New Roman', serif;
+            font-weight: bold;
+        }
+
+        .banner-ofertas p:last-child {
+            font-size: 1.5rem;
+            color: white;
+            margin: 1rem 0;
+        }
+    </style>
+</head>
+<body>
+<!-- HEADER -->
+    <header class="header">
+        <div class="header-content">
+            <img src="../Imagenes/logo1.jpeg"alt="Logo Viveres ELI'S" class="logo">
+            <div class="header-text">
+                <h1>VIVERES ELI'S</h1>
+                <p class="slogan">Tu tienda de confianza en línea</p>
+            </div>
+        </div>
+    </header>
+ 
+  <nav class="nav">
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li class="dropdown">
+                <a href="ProductosO.html"class="dropbtn">Productos</a>
+                <div class="dropdown-content">
+                    <a href="bebidas.html">Bebidas Alcohólicas</a>
+                    <center> <a href="ProductosO.html">Abarrotes</a> </center>
+                    <a href="limpieza.html">Limpieza e Higiene</a>
+                </div>
+            </li>
+            <li><a href="Ofertas.html">Ofertas</a></li>
+            <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contentedor">
+        <section class="ofertas">
+            <h2> Ofertas Especiales</h2>
+            <p class="descripcion">
+                Descubre promociones exclusivas en productos esenciales para tu hogar.
+                ¡Aprovecha antes de que se acaben!
+            </p>
+
+            <!-- ===== SLIDER DE OFERTAS ===== -->
+            <div id="kiko-slider">
+                <ul class="slider">
+                    <li id="slide1">
+                        <img src="../Imagenes/papelhOF.jpeg"alt="Oferta 1 - Papel Higiénico">
+                    </li>
+                    <li id="slide2">
+                        <img src="../Imagenes/lavatodoOF.jpeg" alt="Oferta 2 - Lavatodo">
+                    </li>
+                    <li id="slide3">
+                        <img src="../Imagenes/ducaOF.jpeg" alt="Oferta 3 - Duca">
+                    </li>
+                </ul>
+
+                <!-- Navegación del slider -->
+                <div class="slider-nav">
+                    <a href="#slide1"> 1</a>
+                    <a href="#slide2">2</a>
+                    <a href="#slide3"> 3</a>
+                </div>
+            </div>
+
+            <!-- ===== TARJETAS DE OFERTAS DESTACADAS ===== -->
+            <div class="galeria-ofertas">
+
+                <div class="card-oferta">
+                    <img src="../Imagenes/arrozof.jpeg"alt="Arroz en oferta">
+                    <h4>Arroz Familiar</h4>
+                    <p>Antes: <span style="text-decoration: line-through; color: #999;">$2.50</span><br><strong>¡Ahora: $1.99!</strong></p>
+                </div>
+
+                <div class="card-oferta">
+                    <img src="../Imagenes/papelhOF.jpeg" alt="Papel Higiénico en oferta">
+                    <h4>Papel Higiénico</h4>
+                    <p>Antes: <span style="text-decoration: line-through; color: #999;">$4.00</span><br><strong>¡Ahora: $3.20!</strong></p>
+                </div>
+
+                <div class="card-oferta">
+                    <img src="../Imagenes/SuavitelesOf.jpeg" alt="Suavitel en oferta">
+                    <h4>Suavitel</h4>
+                    <p>Antes: <span style="text-decoration: line-through; color: #999;">$1.50</span><br><strong>¡Ahora: $1.00!</strong></p>
+                </div>
+
+                <div class="card-oferta">
+                    <img src="../Imagenes/vive100.jpeg" alt="Vive100 en oferta">
+                    <h4>Vive100</h4>
+                    <p>Antes: <span style="text-decoration: line-through; color: #999;">$1.50</span><br><strong>¡Ahora: $1.00!</strong></p>
+                </div>
+
+                <div class="card-oferta">
+                    <img src="../Imagenes/sporade.jpeg" alt="Sporade en oferta">
+                    <h4>Sporade</h4>
+                    <p>Antes: <span style="text-decoration: line-through; color: #999;">$1.00</span><br><strong>¡Ahora: $0.75!</strong></p>
+                </div>
+
+                <div class="card-oferta">
+                    <img src="../Imagenes/acite.jpeg" alt="Aceite en oferta">
+                    <h4>Aceite</h4>
+                    <p>Antes: <span style="text-decoration: line-through; color: #999;">$2.50</span><br><strong>¡Ahora: $1.95!</strong></p>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+   <!-- FOOTER -->
+    <footer class="footer">
+        <p> Teléfono: 0967683177</p>
+        <p>Facebook: Viveres ELI'S</p>
+        <p>Instagram: @ViveresELIS</p>
+        <p class="copy">© 2026 Viveres ELI'S - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF -8">
+	 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bebidas | Viveres ELI'S</title>
+    <link rel="stylesheet" href="../Hojas de estilo/prueba.css">
+    <style>
+        /* Estilos específicos para bebidas */
+        .categoria-destacada {
+            background: linear-gradient(135deg, #fff3e0, #fff);
+            border-radius: 30px;
+            padding: 2rem;
+            margin: 3rem 0;
+            border: 2px solid #ffd966;
+        }
+        
+        .categoria-destacada h3 {
+            font-size: 2.2rem;
+            color: #1e4a20;
+            text-align: center;
+            margin-bottom: 2rem;
+            font-family: "Times New Roman", Times, serif;
+            border-bottom: 3px solid #ffd966;
+            display: inline-block;
+            padding-bottom: 0.5rem;
+        }
+        
+        .badge-tipo {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: #1e4a20;
+            color: #ffd966;
+            padding: 0.3rem 1rem;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            border: 1px solid #ffd966;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-content">
+            <img  src="../Imagenes/logo1.jpeg"alt="Logo Viveres ELI'S" class="logo">
+            <div class="header-text">
+                <h1>VIVERES ELI'S</h1>
+                <p class="slogan">Tu tienda de confianza en línea</p>
+            </div>
+        </div>
+    </header>
+
+   
+  
+  <nav class="nav">
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li class="dropdown">
+                <a href="ProductosO.html"class="dropbtn">Productos</a>
+                <div class="dropdown-content">
+                    <a href="bebidas.html">Bebidas Alcohólicas</a>
+                    <center> <a href="ProductosO.html">Abarrotes</a> </center>
+                    <a href="limpieza.html">Limpieza e Higiene</a>
+                </div>
+            </li>
+            <li><a href="Ofertas.html">Ofertas</a></li>
+            <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contentedor">
+        <section class="productos">
+            <h2>Bebidas y Licores</h2>
+            <p class="descripcion">
+                Tradición que se destila y calidad que se reconoce. Las mejores bebidas para tus momentos especiales.
+            </p>
+
+            <!-- CATEGORÍA 1: Aguardientes y Cañas -->
+            <div class="categoria">
+                <h3>Aguardientes y Cañas</h3>
+                
+                <div class="galeria-productos">
+
+                    <div class="card-producto">
+                        <span class="badge-tipo"> Tradicional</span>
+                        <img  src="../Imagenes/puro.jpeg" alt="Aguardiente de caña">
+                        <h4>Aguardiente de caña</h4>
+                        <p class="precio">$1.50</p>
+                    </div>
+
+                    <div class="card-producto">
+                        <span class="badge-tipo">Pura caña</span>
+                        <img src="../Imagenes/puracaña.jpeg" alt="Pura Caña">
+                        <h4>Pura Caña</h4>
+                        <p class="precio">$2.00</p>
+                    </div>
+
+                    <div class="card-producto">
+                        <span class="badge-tipo">Popular</span>
+                        <img src="../Imagenes/pajaroazul.jpeg"alt="Pájaro Azul">
+                        <h4>Pájaro Azul</h4>
+                        <p class="precio">$2.00</p>
+                    </div>
+
+                    <div class="card-producto">
+                        <span class="badge-tipo">Premium</span>
+                        <img src="../Imagenes/zhumir.jpeg" alt="Zhumir">
+                        <h4>Zhumir</h4>
+                        <p class="precio">$3.25</p>
+                    </div>
+
+                    <div class="card-producto">
+                        <span class="badge-tipo">Gran Zhumir</span>
+                        <img src="../Imagenes/zhumirgr.jpeg"alt="Zhumir Gran Reserva">
+                        <h4>Zhumir Gran Reserva</h4>
+                        <p class="precio">$6.00</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- CATEGORÍA 2: Bebidas preparadas y mezclas -->
+            <div class="categoria">
+                <h3>Bebidas Preparadas y Mezclas</h3>
+                
+                <div class="galeria-productos">
+
+                    <div class="card-producto">
+                        <span class="badge-tipo">Diferentes Sabores</span>
+                        <img src="../Imagenes/switchp.jpeg" alt="Switch Uva">
+                        <h4>Switch Pequeños </h4>
+                        <p class="precio">$2.00</p>
+                    </div>
+
+                    <div class="card-producto">
+                        <span class="badge-tipo">Diferentes Sabores</span>
+                        <img src="../Imagenes/switchgr.jpeg" alt="Switch Naranja">
+                        <h4>Switch Grandes </h4>
+                        <p class="precio">$3,10</p>
+                    </div>
+
+                    <div class="card-producto">
+                        <span class="badge-tipo">Diferentes Sabores</span>
+                        <img src="../Imagenes/switchgela.jpeg"alt="Switch Frutilla">
+                        <h4>Gelatinas de Switch </h4>
+                        <p class="precio">$0,25</p>
+                    </div>
+
+                    <div class="card-producto">
+                        <span class="badge-tipo">Variedad</span>
+                        <img  src="../Imagenes/pomas.jpeg"alt="Preparados de Pura Caña">
+                        <h4>Preparados de Pura Caña</h4>
+                        <p class="precio">$3.00</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- CATEGORÍA 3: Licores importados y especiales -->
+            <div class="categoria">
+                <h3> Licores Importados y Especiales</h3>
+                
+                <div class="galeria-productos">
+
+                    <div class="card-producto">
+                        <span class="badge-tipo"> Escocés</span>
+                        <img src="../Imagenes/grant´s.jpeg"alt="Grant's Triple">
+                        <h4>Grant's Triple</h4>
+                        <p class="precio">$20.00</p>
+                    </div>
+
+                    <div class="card-producto">
+                        <span class="badge-tipo"> Old Times</span>
+                        <img src="../Imagenes/oldtime.jpeg"alt="Old Times">
+                        <h4>Old Times</h4>
+                        <p class="precio">$8.00</p>
+                    </div>
+
+                    <div class="card-producto">
+                        <span class="badge-tipo"> Tropical</span>
+                        <img src="../Imagenes/tropico.jpeg"alt="Trópico">
+                        <h4>Trópico</h4>
+                        <p class="precio">$3.25</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- BANNER PROMOCIONAL DE BEBIDAS -->
+            <div style="text-align: center; margin: 4rem 0 2rem; background: linear-gradient(135deg, #8B4513, #5D2E0F); padding: 2.5rem; border-radius: 60px; border: 4px solid #ffd966;">
+                <p style="font-size: 2.2rem; color: #ffd966; font-family: 'Times New Roman', serif; font-weight: bold;">¡Happy Hour en casa!</p>
+                <p style="font-size: 1.5rem; color: white; margin: 1rem 0;">10% de descuento en bebidas seleccionadas</p>
+                <p style="font-size: 1.2rem; color: #ffd966;">Válido todos los viernes</p>
+            </div>
+
+        </section>
+    </main>
+
+     <!-- FOOTER -->
+    <footer class="footer">
+        <p> Teléfono: 0967683177</p>
+        <p>Facebook: Viveres ELI'S</p>
+        <p>Instagram: @ViveresELIS</p>
+        <p class="copy">© 2026 Viveres ELI'S - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>

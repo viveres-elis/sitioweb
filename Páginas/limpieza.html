@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF -8">
+	 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Limpieza e Higiene | Viveres ELI'S</title>
+    <link rel="stylesheet" href="../Hojas de estilo/prueba.css">
+    <style>
+        /* Pequeños ajustes específicos para limpieza */
+        .card-producto p.descripcion-corta {
+            font-size: 1.1rem;
+            color: #666;
+            font-style: italic;
+            margin: 0.3rem 0;
+            background: none;
+            padding: 0;
+            box-shadow: none;
+            font-weight: normal;
+            font-family: "Times New Roman", Times, serif;
+        }
+        
+        .card-producto .precio {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #b45f06;
+            background: linear-gradient(135deg, #ffd966, #ffe599);
+            display: inline-block;
+            padding: 0.5rem 2rem;
+            border-radius: 40px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            border: 1px solid #1e4a20;
+            margin-top: 0.8rem;
+            font-family: "Times New Roman", Times, serif;
+        }
+
+        .categoria h3 i {
+            color: #ffd966;
+            margin-right: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+
+
+<!-- HEADER -->
+    <header class="header">
+        <div class="header-content">
+            <img src="../Imagenes/logo1.jpeg"alt="Logo Viveres ELI'S" class="logo">
+            <div class="header-text">
+                <h1>VIVERES ELI'S</h1>
+                <p class="slogan">Tu tienda de confianza en línea</p>
+            </div>
+        </div>
+    </header>
+
+  <nav class="nav">
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li class="dropdown">
+                <a href="ProductosO.html"class="dropbtn">Productos</a>
+                <div class="dropdown-content">
+                    <a href="bebidas.html">Bebidas Alcohólicas</a>
+                    <center> <a href="ProductosO.html">Abarrotes</a> </center>
+                    <a href="limpieza.html">Limpieza e Higiene</a>
+                </div>
+            </li>
+            <li><a href="Ofertas.html">Ofertas</a></li>
+            <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contentedor">
+        <section class="productos">
+            <h2>Productos de Limpieza e Higiene Personal</h2>
+            <p class="descripcion">
+                Mantén tu hogar impecable y tu familia fresca con nuestra línea de productos de limpieza e higiene personal. ¡Calidad y precio justo!
+            </p>
+
+            <!-- CATEGORÍA: Limpieza e Higiene -->
+            <div class="categoria">
+                <h3><i></i> Productos de Limpieza y Cuidado Personal</h3>
+                
+                <div class="galeria-productos">
+
+                    <!-- Producto 1: Shampoo (con descripción) -->
+                    <div class="card-producto">
+                        <img src="../Imagenes/shampoo.jpg" alt="Shampoo">
+                        <h4>Shampoo</h4>
+                        <p class="descripcion-corta">Para todo tipo de cabello</p>
+                        <p class="precio">$2.50</p>
+                    </div>
+
+                    <!-- Producto 2: Ciclón -->
+                    <div class="card-producto">
+                        <img src="../Imagenes/ciclon.jpeg" alt="Ciclón">
+                        <h4>Ciclón</h4>
+                        <p class="precio">$1.00</p>
+                    </div>
+
+                    <!-- Producto 3: Lavado -->
+                    <div class="card-producto">
+                        <img src="../Imagenes/Lavatodo.jpeg"alt="Lavado">
+                        <h4>Lavatodo</h4>
+                        <p class="precio">$1.50</p>
+                    </div>
+
+                    <!-- Producto 4: Pinoclin -->
+                    <div class="card-producto">
+                        <img src="../Imagenes/pinoclin.jpeg" alt="Pinoclin">
+                        <h4>Pinoclin</h4>
+                        <p class="precio">$1.00</p>
+                    </div>
+
+                    <!-- Producto 5: Papel Higiénico -->
+                    <div class="card-producto">
+                        <img src="../Imagenes/papelhOF.jpeg" alt="Papel Higiénico">
+                        <h4>Papel Higiénico</h4>
+                        <p class="precio">$2.00</p>
+                    </div>
+
+                    <!-- Producto 6: Sepillón -->
+                    <div class="card-producto">
+                        <img src="../Imagenes/sepillo.jpeg"alt="Sepillón">
+                        <h4>Sepillón</h4>
+                        <p class="precio">$1.25</p>
+                    </div>
+
+                    <!-- Producto 7: Pañales -->
+                    <div class="card-producto">
+                        <img src="../Imagenes/pañales.jpg"alt="Pañales">
+                        <h4>Pañales</h4>
+                        <p class="precio">$2.00</p>
+                    </div>
+
+                    <!-- Producto 8: Suavitel -->
+                    <div class="card-producto">
+                        <img src="../Imagenes/SuavitelesOf.jpeg"alt="Suavitel">
+                        <h4>Suavitel</h4>
+                        <p class="precio">$1.00</p>
+                    </div>
+
+                    <!-- Producto 9: Jabón adicional (si tienes) -->
+                    <div class="card-producto">
+                        <img src="../Imagenes/tips.jpeg"alt="Jabón de baño">
+                        <h4>Tips </h4>
+                        <p class="descripcion-corta">Frescura y limpieza</p>
+                        <p class="precio">$0.75</p>
+                    </div>
+
+                    <!-- Producto 10: Desinfectante -->
+                    <div class="card-producto">
+                        <img src="../Imagenes/jabonmanos.jpeg" alt="Desinfectante">
+                        <h4> Jabón de manos</h4>
+                        <p class="descripcion-corta">Elimina gérmenes</p>
+                        <p class="precio">$1.30</p>
+                    </div> 
+					<div class="card-producto">
+                        <img src="../Imagenes/pasta.jpeg" alt="Desinfectante">
+                        <h4> Pasta Dental </h4>
+                        <p class="descripcion-corta"></p>
+                        <p class="precio">$1.50</p>
+                    </div>
+					 <div class="card-producto">
+                        <img src="../Imagenes/pañitos.jpeg" alt="Desinfectante">
+                        <h4> Toallitas Húmedas </h4>
+                        <p class="descripcion-corta">Elimina gérmenes</p>
+                        <p class="precio">$1.20</p>
+                    </div>
+
+                </div> <!-- Fin galeria-productos -->
+            </div> <!-- Fin categoria -->
+
+  
+
+        </section>
+    </main>
+
+  <!-- FOOTER -->
+    <footer class="footer">
+        <p> Teléfono: 0967683177</p>
+        <p>Facebook: Viveres ELI'S</p>
+        <p>Instagram: @ViveresELIS</p>
+        <p class="copy">© 2026 Viveres ELI'S - Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>

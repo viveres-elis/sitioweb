@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF -8">
+	 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Viveres ELI'S</title>
+    <link rel="stylesheet" href="../Hojas de estilo/prueba.css">
+    <style>
+        /* Estilos específicos para la página de contacto */
+        .contacto-box {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .formulario {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(30, 74, 32, 0.15);
+            border: 2px solid #ffd966;
+        }
+
+        .formulario label {
+            display: block;
+            font-size: 1.2rem;
+            color: #1e4a20;
+            font-weight: bold;
+            margin: 1rem 0 0.3rem;
+            font-family: "Times New Roman", Times, serif;
+        }
+
+        .formulario input,
+        .formulario textarea {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 2px solid #ddd;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-family: "Times New Roman", Times, serif;
+            transition: all 0.3s;
+        }
+
+        .formulario input:focus,
+        .formulario textarea:focus {
+            border-color: #ffd966;
+            outline: none;
+            box-shadow: 0 0 0 3px #ffd96650;
+        }
+
+        .formulario textarea {
+            height: 150px;
+            resize: vertical;
+        }
+
+        .formulario button {
+            background: linear-gradient(135deg, #1e4a20, #0f3a10);
+            color: #ffd966;
+            border: 2px solid #ffd966;
+            padding: 1rem 2rem;
+            font-size: 1.3rem;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            margin-top: 1.5rem;
+            width: 100%;
+            font-family: "Times New Roman", Times, serif;
+            transition: all 0.3s;
+        }
+
+        .formulario button:hover {
+            background: #ffd966;
+            color: #0f3a10;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px #ffd96680;
+        }
+
+        .info-contacto-extra {
+            background: linear-gradient(135deg, #1e4a20, #0f3a10);
+            color: white;
+            padding: 2rem;
+            border-radius: 20px;
+            border: 3px solid #ffd966;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .info-contacto-extra h3 {
+            font-size: 2rem;
+            color: #ffd966;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px dashed #ffd966;
+            padding-bottom: 0.5rem;
+            font-family: "Times New Roman", Times, serif;
+        }
+
+        .info-contacto-extra p {
+            font-size: 1.3rem;
+            margin: 1rem 0;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-family: "Times New Roman", Times, serif;
+        }
+
+        .info-contacto-extra i {
+            font-size: 1.8rem;
+            color: #ffd966;
+            width: 30px;
+        }
+
+        .info-contacto-extra .copy {
+            margin-top: 2rem;
+            font-size: 1rem;
+            color: #ffd966;
+            border-top: 1px solid #ffd966;
+            padding-top: 1rem;
+            text-align: center;
+        }
+
+        .horario-atencion {
+            margin-top: 2rem;
+            padding: 1.5rem;
+            background: rgba(255, 217, 102, 0.1);
+            border-radius: 15px;
+            border-left: 5px solid #ffd966;
+        }
+
+        .horario-atencion h4 {
+            font-size: 1.5rem;
+            color: #ffd966;
+            margin-bottom: 0.8rem;
+        }
+
+        .horario-atencion p {
+            margin: 0.3rem 0;
+        }
+
+        @media (max-width: 768px) {
+            .contacto-box {
+                grid-template-columns: 1fr;
+            }
+			 .contacto h2 {
+        text-align: center !important;
+        font-size: 2.5rem !important;
+        color: #1e4a20 !important;
+        border-bottom: 3px solid #ffd966 !important;
+        display: inline-block !important;
+        margin: 2rem auto 1rem !important;
+        padding-bottom: 0.3rem !important;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-content">
+            <img src="../Imagenes/logo1.jpeg"alt="Logo Viveres ELI'S" class="logo">
+            <div class="header-text">
+                <h1>VIVERES ELI'S</h1>
+                <p class="slogan">Tu tienda de confianza en línea</p>
+            </div>
+        </div>
+    </header>
+
+  <nav class="nav">
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li class="dropdown">
+                <a href="ProductosO.html"class="dropbtn">Productos</a>
+                <div class="dropdown-content">
+                    <a href="bebidas.html">Bebidas Alcohólicas</a>
+                    <center> <a href="ProductosO.html">Abarrotes</a> </center>
+                    <a href="limpieza.html">Limpieza e Higiene</a>
+                </div>
+            </li>
+            <li><a href="Ofertas.html">Ofertas</a></li>
+            <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenedor>
+        <section class= "Contacto" >
+            <h2> Contacto</h2>
+            <p class="descripcion">
+                ¿Tienes alguna consulta o sugerencia? Escríbenos y te responderemos lo antes posible.
+            </p>
+
+            <div class="contacto-box">
+                <!-- FORMULARIO DE CONTACTO -->
+                <form class="formulario" action="https://formspree.io/f/mkovzqwg" method="POST">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required>
+
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required>
+
+                    <label for="mensaje"> Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" placeholder="Escribe lo que deseas consultar o comprar... Te contestaremos al instante." required></textarea>
+
+                    <button type="submit">Enviar mensaje</button>
+                </form>
+
+                <!-- INFORMACIÓN DE CONTACTO EXTRA -->
+                <div class="info-contacto-extra">
+                    <h3>Información de contacto</h3>
+                    
+                    <p><i></i> <strong>Teléfono:</strong> 0967683177</p>
+                    <p><i></i> <strong>Facebook:</strong> Viveres ELI'S</p>
+                    <p><i></i> <strong>Instagram:</strong> @ViveresELIS</p>
+                    
+                    <div class="horario-atencion">
+                        <h4>Horario de atención</h4>
+                        <p>Lunes a Viernes: 8:00 AM - 8:00 PM</p>
+                        <p>Sábados: 9:00 AM - 6:00 PM</p>
+                        <p>Domingos: 9:00 AM - 1:00 PM</p>
+                    </div>
+
+                    <p class="copy">© 2026 Viveres ELI'S - Todos los derechos reservados</p>
+                </div>
+            </div>
+
+            <!-- MAPA O UBICACIÓN (opcional) -->
+            <div style="margin: 3rem 0; text-align: center;">
+                <div style="background: #f5f5f5; padding: 2rem; border-radius: 20px; border: 2px dashed #ffd966;">
+                    <p style="font-size: 1.3rem; color: #1e4a20;"> <strong>Visítanos en:</strong> Calle Perez Pareja #319, Machachi</p>
+                   
+            </div>
+
+        </section>
+    </main>
+
+  <!-- FOOTER -->
+    <footer class="footer">
+        <p> Teléfono: 0967683177</p>
+        <p>Facebook: Viveres ELI'S</p>
+        <p>Instagram: @ViveresELIS</p>
+        <p class="copy">© 2026 Viveres ELI'S - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
